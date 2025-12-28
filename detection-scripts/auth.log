@@ -1,0 +1,104 @@
+Dec 28 01:10:00 hackme-virtual-machine systemd-logind[853]: New seat seat0.
+Dec 28 01:10:00 hackme-virtual-machine systemd-logind[853]: Watching system buttons on /dev/input/event0 (Power Button)
+Dec 28 01:10:00 hackme-virtual-machine systemd-logind[853]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+Dec 28 01:10:00 hackme-virtual-machine gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=128) by (uid=0)
+Dec 28 01:10:00 hackme-virtual-machine systemd-logind[853]: New session c1 of user gdm.
+Dec 28 01:10:00 hackme-virtual-machine systemd: pam_unix(systemd-user:session): session opened for user gdm(uid=128) by (uid=0)
+Dec 28 01:10:05 hackme-virtual-machine polkitd(authority=local): Registered Authentication Agent for unix-session:c1 (system bus name :1.38 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 28 01:10:28 hackme-virtual-machine dbus-daemon[815]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+Dec 28 01:14:28 hackme-virtual-machine gdm-password]: gkr-pam: unable to locate daemon control file
+Dec 28 01:14:28 hackme-virtual-machine gdm-password]: gkr-pam: stashed password to try later in open session
+Dec 28 01:14:28 hackme-virtual-machine gdm-password]: pam_unix(gdm-password:session): session opened for user hackme(uid=1000) by (uid=0)
+Dec 28 01:14:28 hackme-virtual-machine systemd-logind[853]: New session 2 of user hackme.
+Dec 28 01:14:28 hackme-virtual-machine systemd: pam_unix(systemd-user:session): session opened for user hackme(uid=1000) by (uid=0)
+Dec 28 01:14:28 hackme-virtual-machine gdm-password]: gkr-pam: gnome-keyring-daemon started properly and unlocked keyring
+Dec 28 01:14:30 hackme-virtual-machine gnome-keyring-daemon[1550]: The PKCS#11 component was already initialized
+Dec 28 01:14:30 hackme-virtual-machine gnome-keyring-daemon[1550]: The Secret Service was already initialized
+Dec 28 01:14:30 hackme-virtual-machine gnome-keyring-daemon[1550]: The SSH agent was already initialized
+Dec 28 01:14:31 hackme-virtual-machine polkitd(authority=local): Registered Authentication Agent for unix-session:2 (system bus name :1.82 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 28 01:14:36 hackme-virtual-machine gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+Dec 28 01:14:36 hackme-virtual-machine systemd-logind[853]: Session c1 logged out. Waiting for processes to exit.
+Dec 28 01:14:36 hackme-virtual-machine systemd-logind[853]: Removed session c1.
+Dec 28 01:14:37 hackme-virtual-machine polkitd(authority=local): Unregistered Authentication Agent for unix-session:c1 (system bus name :1.38, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
+Dec 28 01:14:53 hackme-virtual-machine dbus-daemon[815]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+Dec 28 01:15:41 hackme-virtual-machine pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 01:15:41 hackme-virtual-machine pkexec[2765]: hackme: Executing command [USER=root] [TTY=unknown] [CWD=/home/hackme] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+Dec 28 01:17:01 hackme-virtual-machine CRON[2837]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 28 01:17:01 hackme-virtual-machine CRON[2837]: pam_unix(cron:session): session closed for user root
+Dec 28 14:10:31 hackme-virtual-machine systemd-logind[722]: New seat seat0.
+Dec 28 14:10:31 hackme-virtual-machine systemd-logind[722]: Watching system buttons on /dev/input/event0 (Power Button)
+Dec 28 14:10:31 hackme-virtual-machine systemd-logind[722]: Watching system buttons on /dev/input/event1 (AT Translated Set 2 keyboard)
+Dec 28 14:10:33 hackme-virtual-machine gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session opened for user gdm(uid=128) by (uid=0)
+Dec 28 14:10:33 hackme-virtual-machine systemd-logind[722]: New session c1 of user gdm.
+Dec 28 14:10:33 hackme-virtual-machine systemd: pam_unix(systemd-user:session): session opened for user gdm(uid=128) by (uid=0)
+Dec 28 14:10:40 hackme-virtual-machine polkitd(authority=local): Registered Authentication Agent for unix-session:c1 (system bus name :1.41 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 28 14:10:48 hackme-virtual-machine gdm-password]: gkr-pam: unable to locate daemon control file
+Dec 28 14:10:48 hackme-virtual-machine gdm-password]: gkr-pam: stashed password to try later in open session
+Dec 28 14:10:48 hackme-virtual-machine gdm-password]: pam_unix(gdm-password:session): session opened for user hackme(uid=1000) by (uid=0)
+Dec 28 14:10:48 hackme-virtual-machine systemd-logind[722]: New session 2 of user hackme.
+Dec 28 14:10:48 hackme-virtual-machine systemd: pam_unix(systemd-user:session): session opened for user hackme(uid=1000) by (uid=0)
+Dec 28 14:10:48 hackme-virtual-machine gdm-password]: gkr-pam: gnome-keyring-daemon started properly and unlocked keyring
+Dec 28 14:10:50 hackme-virtual-machine gnome-keyring-daemon[1471]: The Secret Service was already initialized
+Dec 28 14:10:50 hackme-virtual-machine gnome-keyring-daemon[1471]: The PKCS#11 component was already initialized
+Dec 28 14:10:50 hackme-virtual-machine gnome-keyring-daemon[1471]: The SSH agent was already initialized
+Dec 28 14:10:52 hackme-virtual-machine polkitd(authority=local): Registered Authentication Agent for unix-session:2 (system bus name :1.79 [/usr/bin/gnome-shell], object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8)
+Dec 28 14:11:00 hackme-virtual-machine gdm-launch-environment]: pam_unix(gdm-launch-environment:session): session closed for user gdm
+Dec 28 14:11:00 hackme-virtual-machine systemd-logind[722]: Session c1 logged out. Waiting for processes to exit.
+Dec 28 14:11:01 hackme-virtual-machine dbus-daemon[677]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+Dec 28 14:11:01 hackme-virtual-machine systemd-logind[722]: Removed session c1.
+Dec 28 14:11:01 hackme-virtual-machine polkitd(authority=local): Unregistered Authentication Agent for unix-session:c1 (system bus name :1.41, object path /org/freedesktop/PolicyKit1/AuthenticationAgent, locale en_US.UTF-8) (disconnected from bus)
+Dec 28 14:11:11 hackme-virtual-machine systemd: pam_unix(systemd-user:session): session closed for user gdm
+Dec 28 14:11:35 hackme-virtual-machine sudo: pam_unix(sudo:auth): authentication failure; logname= uid=1000 euid=0 tty=/dev/pts/0 ruser=hackme rhost=  user=hackme
+Dec 28 14:11:47 hackme-virtual-machine sudo: pam_unix(sudo:auth): conversation failed
+Dec 28 14:11:47 hackme-virtual-machine sudo: pam_unix(sudo:auth): auth could not identify password for [hackme]
+Dec 28 14:11:47 hackme-virtual-machine sudo:   hackme : 2 incorrect password attempts ; TTY=pts/0 ; PWD=/home/hackme ; USER=root ; COMMAND=/usr/bin/su
+Dec 28 14:11:57 hackme-virtual-machine sudo:   hackme : TTY=pts/0 ; PWD=/root ; USER=root ; COMMAND=/bin/bash
+Dec 28 14:11:57 hackme-virtual-machine sudo: pam_unix(sudo-i:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 14:12:07 hackme-virtual-machine pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 14:12:07 hackme-virtual-machine pkexec[2373]: hackme: Executing command [USER=root] [TTY=unknown] [CWD=/home/hackme] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+Dec 28 14:14:25 hackme-virtual-machine useradd[3196]: new user: name=sshd, UID=129, GID=65534, home=/run/sshd, shell=/usr/sbin/nologin, from=none
+Dec 28 14:14:25 hackme-virtual-machine usermod[3203]: change user 'sshd' password
+Dec 28 14:14:25 hackme-virtual-machine chage[3210]: changed password expiry for sshd
+Dec 28 14:14:27 hackme-virtual-machine sshd[3310]: Server listening on 0.0.0.0 port 22.
+Dec 28 14:14:27 hackme-virtual-machine sshd[3310]: Server listening on :: port 22.
+Dec 28 14:15:05 hackme-virtual-machine pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 14:15:05 hackme-virtual-machine pkexec[3592]: hackme: Executing command [USER=root] [TTY=unknown] [CWD=/home/hackme] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+Dec 28 14:16:36 hackme-virtual-machine sudo:     root : TTY=pts/1 ; PWD=/root ; USER=root ; COMMAND=/usr/sbin/adduser testuser
+Dec 28 14:16:36 hackme-virtual-machine sudo: pam_unix(sudo:session): session opened for user root(uid=0) by hackme(uid=0)
+Dec 28 14:16:37 hackme-virtual-machine groupadd[3982]: group added to /etc/group: name=testuser, GID=1001
+Dec 28 14:16:37 hackme-virtual-machine groupadd[3982]: group added to /etc/gshadow: name=testuser
+Dec 28 14:16:37 hackme-virtual-machine groupadd[3982]: new group: name=testuser, GID=1001
+Dec 28 14:16:37 hackme-virtual-machine useradd[3988]: new user: name=testuser, UID=1001, GID=1001, home=/home/testuser, shell=/bin/bash, from=/dev/pts/3
+Dec 28 14:16:49 hackme-virtual-machine passwd[3999]: pam_unix(passwd:chauthtok): password changed for testuser
+Dec 28 14:16:49 hackme-virtual-machine passwd[3999]: gkr-pam: couldn't update the login keyring password: no old password was entered
+Dec 28 14:17:01 hackme-virtual-machine CRON[4101]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 28 14:17:01 hackme-virtual-machine CRON[4101]: pam_unix(cron:session): session closed for user root
+Dec 28 14:17:03 hackme-virtual-machine chfn[4070]: changed user 'testuser' information
+Dec 28 14:17:05 hackme-virtual-machine sudo: pam_unix(sudo:session): session closed for user root
+Dec 28 14:18:33 hackme-virtual-machine sudo:     root : TTY=pts/1 ; PWD=/var/log ; USER=root ; COMMAND=/usr/bin/tail -f /var/log/auth.log
+Dec 28 14:18:33 hackme-virtual-machine sudo: pam_unix(sudo:session): session opened for user root(uid=0) by hackme(uid=0)
+Dec 28 14:20:26 hackme-virtual-machine sshd[4205]: Connection closed by 192.168.28.10 port 54756 [preauth]
+Dec 28 14:21:35 hackme-virtual-machine sshd[4210]: Connection closed by 192.168.28.10 port 52436 [preauth]
+Dec 28 14:23:38 hackme-virtual-machine sshd[4219]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.28.10  user=testuser
+Dec 28 14:23:39 hackme-virtual-machine sshd[4219]: Failed password for testuser from 192.168.28.10 port 52458 ssh2
+Dec 28 14:23:50 hackme-virtual-machine sshd[4219]: Failed password for testuser from 192.168.28.10 port 52458 ssh2
+Dec 28 14:24:05 hackme-virtual-machine pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 14:24:05 hackme-virtual-machine pkexec[5298]: hackme: Executing command [USER=root] [TTY=unknown] [CWD=/home/hackme] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+Dec 28 14:27:05 hackme-virtual-machine pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 14:27:05 hackme-virtual-machine pkexec[8334]: hackme: Executing command [USER=root] [TTY=unknown] [CWD=/home/hackme] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+Dec 28 14:28:05 hackme-virtual-machine sshd[10088]: error: kex_exchange_identification: Connection closed by remote host
+Dec 28 14:28:05 hackme-virtual-machine sshd[10088]: Connection closed by 192.168.28.10 port 55728
+Dec 28 14:30:01 hackme-virtual-machine CRON[11738]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Dec 28 14:30:01 hackme-virtual-machine CRON[11738]: pam_unix(cron:session): session closed for user root
+Dec 28 14:30:05 hackme-virtual-machine pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 14:30:05 hackme-virtual-machine pkexec[11848]: hackme: Executing command [USER=root] [TTY=unknown] [CWD=/home/hackme] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+Dec 28 14:33:05 hackme-virtual-machine pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 14:33:05 hackme-virtual-machine pkexec[20199]: hackme: Executing command [USER=root] [TTY=unknown] [CWD=/home/hackme] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+Dec 28 14:36:05 hackme-virtual-machine pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 14:36:05 hackme-virtual-machine pkexec[22868]: hackme: Executing command [USER=root] [TTY=unknown] [CWD=/home/hackme] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+Dec 28 14:39:05 hackme-virtual-machine pkexec: pam_unix(polkit-1:session): session opened for user root(uid=0) by (uid=1000)
+Dec 28 14:39:05 hackme-virtual-machine pkexec[25369]: hackme: Executing command [USER=root] [TTY=unknown] [CWD=/home/hackme] [COMMAND=/usr/lib/update-notifier/package-system-locked]
+Dec 28 14:40:41 hackme-virtual-machine gdm-password]: gkr-pam: unlocked login keyring
+Dec 28 14:40:46 hackme-virtual-machine sudo: pam_unix(sudo:session): session closed for user root
+Dec 28 14:41:07 hackme-virtual-machine sudo:     root : TTY=pts/1 ; PWD=/var/log ; USER=root ; COMMAND=/usr/bin/cp /var/log/auth.log /home/hackme/
+Dec 28 14:41:07 hackme-virtual-machine sudo: pam_unix(sudo:session): session opened for user root(uid=0) by hackme(uid=0)
